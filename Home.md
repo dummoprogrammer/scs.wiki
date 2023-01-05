@@ -1,1 +1,1 @@
-Welcome to the Stupid Creeper Simulator wiki! If you are new here, you can use this as a tool for CCL, or to lookup version history.
+Welcome to the Stupid Creeper Simulator wiki! If you are new here, you can use this as a tool for [CCL](https://github.com/dummoprogrammer/scs/wiki/CCL), or to lookup version history.
